@@ -1,4 +1,4 @@
-## About me
+# About me
 
 Hi, I'm K.HariKrishna. You might recognize me as Software developer.
 
@@ -16,4 +16,53 @@ Hi, I'm K.HariKrishna. You might recognize me as Software developer.
 ---
 >GREAT THINGS TAKE TIME , BE PATIENT.
 ---
-# HII
+# PROJECTS
+hello i am 
+```
+harikrishna
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```
+The [background](#About-me) color is `#ffffff` for light mode and for [dark mode](url)
